@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual API Carousel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-content">
+    <h1>Frames & Moments</h1>
+  </div>
+</header>
+
+<nav id="nav">
+  <ul class="nav_links">
+    <li><a href="index.html#home">Home</a></li>
+    <li><a href="about.html#about-us">About us</a></li>
+
+    <button id="theme-toggle">🌙</button>
+
+    <button id="view-toggle">Switch to Grid</button>
+
+    <button id="subscribe-btn" class="subscribe-btn">Subscribe</button>
+
+
+    <li class="dropdown">
+      <button class="dropbtn">Pages</button>
+      <ul class="dropdown-content">
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+<!-- ✅ DEFAULT VIEW: 3D CAROUSEL -->
+<div class="banner">
+  <div class="slider" style="--rotation: 0deg;"></div>
+  <button class="prev">&#10094;</button>
+  <button class="next">&#10095;</button>
+</div>
+
+<!-- ✅ HIDDEN GALLERY (GRID OR CAROUSEL) -->
+<div id="gallery" class="grid-view"></div>
+
+<!-- ✅ Fullscreen -->
+<div class="fullscreen" id="fullscreen">
+  <button id="closeBtn" class="close-btn">&times;</button>
+  <img id="fullscreenImg" src="" alt="Fullscreen Image">
+</div>
+
+<div id="subscribe-popup" class="subscribe-popup">
+  <div class="subscribe-box">
+    <h2>Subscribe</h2>
+    <p>Get updates and curated photos!</p>
+
+    <input type="email" id="subscribe-email" placeholder="Your email address" />
+
+    <button id="subscribe-submit">Subscribe</button>
+
+    <button id="subscribe-close" class="close-subscribe">&times;</button>
+  </div>
+</div>
+
+
+<footer>
+  <div class="footer-content">
+    <p>&copy; 2025 All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
